@@ -104,7 +104,7 @@
 
     <main class="pt-20">
         <!-- SECTION 1: STORY HERO -->
-        <section class="relative py-28 overflow-hidden">
+        <section class="relative py-24 border-b border-theme-border overflow-hidden flex items-center justify-center">
             <!-- Background image -->
             <div class="absolute inset-0 z-0">
                 <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=1400&auto=format&fit=crop"
@@ -225,29 +225,44 @@
         </section>
 
         <!-- SECTION 4: IMPACT STATISTICS -->
-        <section class="py-24 bg-primary text-white relative overflow-hidden">
-            <div
-                class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1529156069898-49953eb1f5ff?q=80&w=1200&auto=format&fit=crop')] opacity-10 bg-cover bg-center">
-            </div>
+        <section class="py-24 bg-gradient-to-br from-primary-dark via-primary to-blue-700 text-white relative overflow-hidden">
+            <!-- Background pattern & photo with dark protective overlay -->
+            <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1529156069898-49953eb1f5ff?q=80&w=1200&auto=format&fit=crop')] bg-cover bg-center opacity-15 mix-blend-overlay"></div>
+            <div class="absolute inset-0 bg-slate-950/40 backdrop-blur-[1px]"></div>
+            
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-                <h2 class="text-3xl font-bold mb-16" data-aos="fade-down">The Ripple Effect</h2>
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 text-white border border-white/25 font-semibold text-sm mb-4 backdrop-blur-md" data-aos="fade-down">
+                    <i data-lucide="sparkles" class="w-4 h-4 text-emerald-300"></i> Platform Impact
+                </div>
+                <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight mb-4 text-white drop-shadow-sm" data-aos="fade-down">The Ripple Effect</h2>
+                <p class="text-lg md:text-xl text-blue-100 max-w-2xl mx-auto mb-16 font-normal drop-shadow-sm" data-aos="fade-down">
+                    Every hour volunteered multiplies across the neighborhood, creating lasting bonds and thriving communities.
+                </p>
 
-                <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
-                    <div data-aos="zoom-in" data-aos-delay="100">
-                        <div class="text-5xl md:text-6xl font-black mb-2 text-secondary">50k+</div>
-                        <div class="text-lg font-medium opacity-90">Hours Exchanged</div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 lg:gap-8">
+                    <!-- Stat 1 -->
+                    <div class="bg-white/10 hover:bg-white/15 backdrop-blur-md border border-white/20 rounded-2xl p-6 sm:p-8 transition-all hover:-translate-y-1 hover:shadow-2xl shadow-lg" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="text-4xl sm:text-5xl md:text-6xl font-black mb-2 text-emerald-300 tracking-tight drop-shadow-md">50k+</div>
+                        <div class="text-base sm:text-lg font-semibold text-white tracking-wide">Hours Exchanged</div>
+                        <p class="text-xs sm:text-sm text-blue-100/90 mt-1">Direct community time</p>
                     </div>
-                    <div data-aos="zoom-in" data-aos-delay="200">
-                        <div class="text-5xl md:text-6xl font-black mb-2 text-secondary">12k</div>
-                        <div class="text-lg font-medium opacity-90">Happy Members</div>
+                    <!-- Stat 2 -->
+                    <div class="bg-white/10 hover:bg-white/15 backdrop-blur-md border border-white/20 rounded-2xl p-6 sm:p-8 transition-all hover:-translate-y-1 hover:shadow-2xl shadow-lg" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="text-4xl sm:text-5xl md:text-6xl font-black mb-2 text-emerald-300 tracking-tight drop-shadow-md">12k</div>
+                        <div class="text-base sm:text-lg font-semibold text-white tracking-wide">Happy Members</div>
+                        <p class="text-xs sm:text-sm text-blue-100/90 mt-1">Active participants</p>
                     </div>
-                    <div data-aos="zoom-in" data-aos-delay="300">
-                        <div class="text-5xl md:text-6xl font-black mb-2 text-secondary">150+</div>
-                        <div class="text-lg font-medium opacity-90">Different Skills</div>
+                    <!-- Stat 3 -->
+                    <div class="bg-white/10 hover:bg-white/15 backdrop-blur-md border border-white/20 rounded-2xl p-6 sm:p-8 transition-all hover:-translate-y-1 hover:shadow-2xl shadow-lg" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="text-4xl sm:text-5xl md:text-6xl font-black mb-2 text-emerald-300 tracking-tight drop-shadow-md">150+</div>
+                        <div class="text-base sm:text-lg font-semibold text-white tracking-wide">Different Skills</div>
+                        <p class="text-xs sm:text-sm text-blue-100/90 mt-1">From coding to baking</p>
                     </div>
-                    <div data-aos="zoom-in" data-aos-delay="400">
-                        <div class="text-5xl md:text-6xl font-black mb-2 text-secondary">$0</div>
-                        <div class="text-lg font-medium opacity-90">Money Spent</div>
+                    <!-- Stat 4 -->
+                    <div class="bg-white/10 hover:bg-white/15 backdrop-blur-md border border-white/20 rounded-2xl p-6 sm:p-8 transition-all hover:-translate-y-1 hover:shadow-2xl shadow-lg" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="text-4xl sm:text-5xl md:text-6xl font-black mb-2 text-emerald-300 tracking-tight drop-shadow-md">$0</div>
+                        <div class="text-base sm:text-lg font-semibold text-white tracking-wide">Money Spent</div>
+                        <p class="text-xs sm:text-sm text-blue-100/90 mt-1">100% time credit powered</p>
                     </div>
                 </div>
             </div>
@@ -292,13 +307,13 @@
                         credits instead of money. Building trust, one hour at a time.
                     </p>
                     <div class="flex gap-4 mt-2">
-                        <a href="#" class="w-10 h-10 rounded-full bg-theme border border-theme-border flex items-center justify-center text-[#1877F2] hover:bg-[#1877F2] hover:text-white hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
+                        <a href="#" class="w-10 h-10 rounded-full bg-theme border border-theme-border flex items-center justify-center text-primary hover:bg-primary hover:text-white hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
                             <i data-lucide="facebook" class="w-5 h-5"></i>
                         </a>
-                        <a href="#" class="w-10 h-10 rounded-full bg-theme border border-theme-border flex items-center justify-center text-[#E4405F] hover:bg-[#E4405F] hover:text-white hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
+                        <a href="#" class="w-10 h-10 rounded-full bg-theme border border-theme-border flex items-center justify-center text-primary hover:bg-primary hover:text-white hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
                             <i data-lucide="instagram" class="w-5 h-5"></i>
                         </a>
-                        <a href="#" class="w-10 h-10 rounded-full bg-theme border border-theme-border flex items-center justify-center text-[#0A66C2] hover:bg-[#0A66C2] hover:text-white hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
+                        <a href="#" class="w-10 h-10 rounded-full bg-theme border border-theme-border flex items-center justify-center text-primary hover:bg-primary hover:text-white hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
                             <i data-lucide="linkedin" class="w-5 h-5"></i>
                         </a>
                     </div>
@@ -347,7 +362,7 @@
 
 
                 <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
-                    class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center hover:bg-primary-dark hover:-translate-y-1 hover:shadow-xl shadow-md transition-all sm:absolute sm:-top-5 sm:right-4 group"
+                    class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center hover:bg-primary-dark hover:-translate-y-1 hover:shadow-xl shadow-md transition-all group"
                     title="Back to top">
                     <i data-lucide="arrow-up" class="w-5 h-5 group-hover:-translate-y-1 transition-transform"></i>
                 </button>
