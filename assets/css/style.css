@@ -1,7 +1,7 @@
 :root {
     --primary-color: #3b82f6; /* Blue 500 */
     --primary-dark: #2563eb;
-    --secondary-color: #10b981; /* Emerald 500 */
+    --secondary-color: #2563eb; /* Blue 600 - keeping within the 3-color palette */
     --text-main: #1f2937; /* Gray 800 */
     --text-muted: #4b5563; /* Gray 600 */
     --bg-main: #ffffff;
@@ -20,7 +20,7 @@
 [data-theme="dark"] {
     --primary-color: #60a5fa; /* Blue 400 */
     --primary-dark: #3b82f6;
-    --secondary-color: #34d399; /* Emerald 400 */
+    --secondary-color: #3b82f6; /* Blue 500 */
     --text-main: #f9fafb; /* Gray 50 */
     --text-muted: #9ca3af; /* Gray 400 */
     --bg-main: #111827; /* Gray 900 */
@@ -132,5 +132,29 @@ html, body {
     .grid.md\:grid-cols-3, 
     .grid.lg\:grid-cols-3 {
         grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
+    }
+}
+
+/* Consistent Hero Heights Across Pages */
+.page-hero {
+    min-height: 440px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.home-hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+@media (max-width: 640px) {
+    .page-hero {
+        min-height: 380px;
     }
 }
